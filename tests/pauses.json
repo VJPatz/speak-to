@@ -1,0 +1,282 @@
+[
+ {
+  "heard": "I work in a small company in the city.",
+  "finished": true,
+  "sound": 0.987
+ },
+ {
+  "heard": "I like my job because the people are kind.",
+  "finished": true,
+  "sound": 0.069
+ },
+ {
+  "heard": "Yesterday I went to the market with my brother.",
+  "finished": true,
+  "sound": 0.96
+ },
+ {
+  "heard": "I am working here since three years.",
+  "finished": true,
+  "sound": 0.989
+ },
+ {
+  "heard": "Yes, I do.",
+  "finished": true,
+  "sound": 0.971
+ },
+ {
+  "heard": "He go to school every day and he like it.",
+  "finished": true,
+  "sound": 0.972
+ },
+ {
+  "heard": "I want to learn cooking because I love food.",
+  "finished": true,
+  "sound": 0.008
+ },
+ {
+  "heard": "We watched a movie and then we ate dinner.",
+  "finished": true,
+  "sound": 0.973
+ },
+ {
+  "heard": "My favorite food is rice and fish.",
+  "finished": true,
+  "sound": 0.987
+ },
+ {
+  "heard": "I think the first option is better for us.",
+  "finished": true,
+  "sound": 0.989
+ },
+ {
+  "heard": "It was a difficult day, but I learned a lot.",
+  "finished": true,
+  "sound": 0.805
+ },
+ {
+  "heard": "What do you think about it",
+  "finished": true,
+  "sound": 0.984
+ },
+ {
+  "heard": "I moved here last year with my family.",
+  "finished": true,
+  "sound": 0.988
+ },
+ {
+  "heard": "No, I have never been there.",
+  "finished": true,
+  "sound": 0.989
+ },
+ {
+  "heard": "I work on the.",
+  "finished": false,
+  "sound": 0.945
+ },
+ {
+  "heard": "I like it because.",
+  "finished": false,
+  "sound": 0.008
+ },
+ {
+  "heard": "Yesterday I went to.",
+  "finished": false,
+  "sound": 0.973
+ },
+ {
+  "heard": "I think that my.",
+  "finished": false,
+  "sound": 0.799
+ },
+ {
+  "heard": "The most important thing is um.",
+  "finished": false,
+  "sound": 0.006
+ },
+ {
+  "heard": "We need to change the",
+  "finished": false,
+  "sound": 0.786
+ },
+ {
+  "heard": "I was very happy when.",
+  "finished": false,
+  "sound": 0.384
+ },
+ {
+  "heard": "He told me that.",
+  "finished": false,
+  "sound": 0.984
+ },
+ {
+  "heard": "My brother and I.",
+  "finished": false,
+  "sound": 0.86
+ },
+ {
+  "heard": "For example, if you",
+  "finished": false,
+  "sound": 0.5
+ },
+ {
+  "heard": "I want to.",
+  "finished": false,
+  "sound": 0.166
+ },
+ {
+  "heard": "The problem was with our.",
+  "finished": false,
+  "sound": 0.985
+ },
+ {
+  "heard": "So why?",
+  "finished": false,
+  "sound": 0.882
+ },
+ {
+  "heard": "I have been working in.",
+  "finished": false,
+  "sound": 0.901
+ },
+ {
+  "heard": "I work in a small company in the city.",
+  "finished": true,
+  "sound": 0.989
+ },
+ {
+  "heard": "I like my job because the people are kind.",
+  "finished": true,
+  "sound": 0.103
+ },
+ {
+  "heard": "Yesterday, I went to the market with my brother.",
+  "finished": true,
+  "sound": 0.987
+ },
+ {
+  "heard": "I am working here since three years.",
+  "finished": true,
+  "sound": 0.99
+ },
+ {
+  "heard": "Yes, i do.",
+  "finished": true,
+  "sound": 0.974
+ },
+ {
+  "heard": "He go to school every day and he like it.",
+  "finished": true,
+  "sound": 0.982
+ },
+ {
+  "heard": "I want to learn cooking because I love food.",
+  "finished": true,
+  "sound": 0.031
+ },
+ {
+  "heard": "We watched a movie and then we ate dinner.",
+  "finished": true,
+  "sound": 0.984
+ },
+ {
+  "heard": "My favorite food is rice and fish.",
+  "finished": true,
+  "sound": 0.989
+ },
+ {
+  "heard": "I think the first option is better for us.",
+  "finished": true,
+  "sound": 0.99
+ },
+ {
+  "heard": "It was a difficult day, but I learned a lot.",
+  "finished": true,
+  "sound": 0.969
+ },
+ {
+  "heard": "What do you think about it",
+  "finished": true,
+  "sound": 0.973
+ },
+ {
+  "heard": "I moved here last year with my family.",
+  "finished": true,
+  "sound": 0.988
+ },
+ {
+  "heard": "No, I have never been there.",
+  "finished": true,
+  "sound": 0.988
+ },
+ {
+  "heard": "I work on day",
+  "finished": false,
+  "sound": 0.972
+ },
+ {
+  "heard": "I like it because",
+  "finished": false,
+  "sound": 0.074
+ },
+ {
+  "heard": "Yesterday I went to",
+  "finished": false,
+  "sound": 0.704
+ },
+ {
+  "heard": "I think that my.",
+  "finished": false,
+  "sound": 0.945
+ },
+ {
+  "heard": "The most important thing is, um.",
+  "finished": false,
+  "sound": 0.006
+ },
+ {
+  "heard": "We need to change that.",
+  "finished": false,
+  "sound": 0.933
+ },
+ {
+  "heard": "I was very happy when.",
+  "finished": false,
+  "sound": 0.653
+ },
+ {
+  "heard": "He told me that",
+  "finished": false,
+  "sound": 0.982
+ },
+ {
+  "heard": "My brother and I.",
+  "finished": false,
+  "sound": 0.978
+ },
+ {
+  "heard": "For example, if you",
+  "finished": false,
+  "sound": 0.52
+ },
+ {
+  "heard": "I want to",
+  "finished": false,
+  "sound": 0.48
+ },
+ {
+  "heard": "The problem was with our.",
+  "finished": false,
+  "sound": 0.988
+ },
+ {
+  "heard": "So i",
+  "finished": false,
+  "sound": 0.49
+ },
+ {
+  "heard": "I have been working in.",
+  "finished": false,
+  "sound": 0.873
+ }
+]

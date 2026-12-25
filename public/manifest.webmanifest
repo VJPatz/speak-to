@@ -1,0 +1,1 @@
+{ "name": "speak-to", "short_name": "speak-to", "start_url": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#ffc9b0", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

@@ -1,0 +1,7 @@
+dist
+node_modules
+public
+e2e/out
+package-lock.json
+evals/transcripts.md
+tests/pauses.json

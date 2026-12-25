@@ -1,0 +1,60 @@
+{
+  "name": "speak-to",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practise speaking English in real conversations. An agentic practice partner that runs entirely in the browser.",
+  "keywords": [
+    "english",
+    "speaking-practice",
+    "on-device-ai",
+    "webgpu",
+    "agents",
+    "langgraph",
+    "web-llm",
+    "language-learning"
+  ],
+  "license": "AGPL-3.0-only",
+  "author": "Vijay P",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run vendor && vite",
+    "build": "npm run vendor && tsc && vite build",
+    "typecheck": "tsc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "e2e": "node e2e/run.mjs",
+    "check": "npm run format:check && npm test && npm run build && npm run e2e",
+    "evals": "node evals/run.ts",
+    "record-voice": "node scripts/record-voice.mjs",
+    "vendor": "node scripts/vendor.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@huggingface/transformers": "^3.8.1",
+    "@langchain/core": "^1.5.7",
+    "@langchain/langgraph": "^1.8.2",
+    "@mlc-ai/web-llm": "^0.2.89",
+    "@ricky0123/vad-web": "^0.0.31",
+    "idb": "^8.0.4",
+    "kokoro-js": "^1.2.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@webgpu/types": "^0.1.74",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
