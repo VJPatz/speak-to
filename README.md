@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://YOUR-GITHUB-NAME.github.io/speak-to/"><strong>Open the app</strong></a> &nbsp;|&nbsp;
+  <a href="https://VJPatz.github.io/speak-to/"><strong>Open the app</strong></a> &nbsp;|&nbsp;
   <a href="docs/ARCHITECTURE.md">Architecture</a> &nbsp;|&nbsp;
   <a href="docs/LEARNING_DESIGN.md">Learning design</a> &nbsp;|&nbsp;
   <a href="docs/EVALUATION.md">Evaluation</a>
