@@ -23,7 +23,7 @@
 
 ![A conversation in speak-to: the partner asks on the left, the learner answers on the right](docs/media/talk.png)
 
-Many people understand English well and still freeze when they have to speak it. speak-to gives them someone to talk to: a partner who reacts to what they really say, wants to know "nice how?", and never gets tired. Afterwards an AI agent picks what to work on, and they go again.
+Many people understand English well and still freeze when they have to speak it. speak-to gives them someone to talk to: a partner who reacts to what they really say, wants to know "nice how?", and never gets tired. Afterwards it picks what to work on, and they go again.
 
 There is no server and no account. The models run on the learner's own computer.
 
